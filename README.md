@@ -25,4 +25,7 @@ A standardized template for creating Obsidian plugins within the `firstsun-dev` 
 - `pnpm run build`: Production build.
 - `pnpm run test`: Run tests.
 - `pnpm run lint`: Lint code.
+- `./init.sh`: Install dependencies from the lockfile if they are missing or out of date. It runs no checks.
+- `./init.sh --verify`: Check the manifest versions, lint and types.
+- `./init.sh --full`: Run every check before you push: the above, tests with coverage, and the production build.
 - `pnpm run version`: Bump version (used by CI; the script reads `npm_package_version`, which pnpm also sets).
